@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agroforte: Futuro Sustentável</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background:#f4f7f2;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1200');
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+header p{
+font-size:1.2rem;
+}
+
+nav{
+background:#2e7d32;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+section{
+max-width:1000px;
+margin:auto;
+padding:60px 20px;
+}
+
+h2{
+color:#2e7d32;
+margin-bottom:20px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+flex:1;
+min-width:250px;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.quiz{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+button{
+background:#2e7d32;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:5px;
+cursor:pointer;
+margin-top:15px;
+}
+
+button:hover{
+background:#1b5e20;
+}
+
+#resultado{
+margin-top:15px;
+font-weight:bold;
+}
+
+footer{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌱 Agroforte: Futuro Sustentável</h1>
+<p>Equilíbrio entre produção agrícola e preservação ambiental.</p>
+</header>
+
+<nav>
+<a href="#agro">Agroforte</a>
+<a href="#sustentabilidade">Sustentabilidade</a>
+<a href="#tecnologia">Tecnologia</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<section id="agro">
+<h2>🚜 O Agroforte</h2>
+<p>
+O agronegócio é um dos pilares da economia brasileira,
+responsável pela produção de alimentos, geração de empregos
+e desenvolvimento do país. Entretanto, o crescimento do setor
+deve ocorrer de forma equilibrada e responsável.
+</p>
+</section>
+
+<section id="sustentabilidade">
+<h2>🌎 Sustentabilidade no Campo</h2>
+
+<div class="cards">
+<div class="card">
+<h3>💧 Uso consciente da água</h3>
+<p>A irrigação inteligente reduz desperdícios e preserva recursos hídricos.</p>
+</div>
+
+<div class="card">
+<h3>🌳 Preservação ambiental</h3>
+<p>A proteção das florestas e da biodiversidade garante equilíbrio ecológico.</p>
+</div>
+
+<div class="card">
+<h3>♻️ Produção responsável</h3>
+<p>Técnicas modernas aumentam a produtividade sem prejudicar o meio ambiente.</p>
+</div>
+</div>
+</section>
+
+<section id="tecnologia">
+<h2>🤖 Tecnologias do Futuro</h2>
+
+<div class="cards">
+<div class="card">
+<h3>🚁 Drones</h3>
+<p>Monitoram plantações e ajudam na tomada de decisões.</p>
+</div>
+
+<div class="card">
+<h3>📡 Sensores</h3>
+<p>Coletam dados sobre solo, clima e umidade em tempo real.</p>
+</div>
+
+<div class="card">
+<h3>🧠 Inteligência Artificial</h3>
+<p>Otimiza a produção agrícola e reduz desperdícios.</p>
+</div>
+</div>
+</section>
+
+<section id="quiz">
+<h2>🎯 Quiz Interativo</h2>
+
+<div class="quiz">
+<p><strong>Qual prática contribui para uma agricultura sustentável?</strong></p>
+
+<br>
+
+<input type="radio" name="resposta" value="errada">
+Queimar áreas de vegetação
+
+<br><br>
+
+<input type="radio" name="resposta" value="certa">
+Uso racional da água
+
+<br><br>
+
+<input type="radio" name="resposta" value="errada">
+Desmatamento ilegal
+
+<br>
+
+<button onclick="verificarResposta()">Verificar</button>
+
+<p id="resultado"></p>
+</div>
+</section>
+
+<footer>
+<p>Projeto desenvolvido para o concurso Agroforte: Futuro Sustentável 🌱</p>
+</footer>
+
+<script>
+function verificarResposta() {
+
+const resposta =
+document.querySelector('input[name="resposta"]:checked');
+
+const resultado =
+document.getElementById("resultado");
+
+if(!resposta){
+resultado.innerHTML =
+"⚠️ Escolha uma alternativa.";
+return;
+}
+
+if(resposta.value === "certa"){
+resultado.innerHTML =
+"✅ Parabéns! Você acertou.";
+} else {
+resultado.innerHTML =
+"❌ Resposta incorreta. Tente novamente.";
+}
+}
+</script>
+
+</body>
+</html>
